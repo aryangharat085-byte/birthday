@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10080e">
+  <meta name="description" content="A little universe made with love for Riddhu, from Aru.">
+  <title>For Riddhu, with love — Aru ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div id="heart-rain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Back to top">A <span>♡</span> R</a>
+    <div class="music-controls">
+      <button class="music-toggle" id="music-toggle" aria-pressed="false">
+        <span class="music-dot"></span><span id="music-label">Play our song</span> ♫
+      </button>
+      <button class="music-picker" id="music-picker" type="button" title="Select an audio file from your device" aria-label="Select audio file">
+        Choose audio
+      </button>
+      <input type="file" id="audio-file-input" accept="audio/*" hidden>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SOMETHING FOR YOU <span class="eyebrow-line"></span></div>
+      <p class="hero-kicker">To my favourite human,</p>
+      <h1>Happy Birthday,<br><span class="script-name">Riddhu</span><span class="title-heart">♡</span></h1>
+      <p class="hero-copy">If I could give you one thing in this world,<br class="desktop-only"> it would be the ability to see yourself through my eyes.</p>
+      <button class="primary-button" id="open-world">Enter our little universe <span>↗</span></button>
+      <div class="scroll-note"><span class="scroll-line"></span> THERE'S A LOT OF LOVE DOWN HERE</div>
+      <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+      <span class="floating-heart fh-one">♡</span><span class="floating-heart fh-two">✦</span><span class="floating-heart fh-three">♡</span>
+    </section>
+
+    <section class="section letter-section reveal" id="letter">
+      <div class="section-heading"><span class="section-index">01 / A LETTER</span><span class="tiny-star">✳</span></div>
+      <div class="letter-card">
+        <div class="letter-top"><span>JUST FOR YOU</span><span>♡</span></div>
+        <p class="letter-dear">My Riddhu,</p>
+        <p class="letter-body" id="typed-letter">Some people make ordinary days feel special. Somehow, you make even the smallest moments feel like memories I want to keep forever. Today is your day, but honestly, I'm the lucky one because I get to know you, laugh with you, and care about you.</p>
+        <p class="letter-body">I hope this new year of your life brings you soft mornings, loud laughter, brave dreams, and a hundred little reasons to smile. Whenever life gets heavy, I hope you remember that you deserve the same love and kindness you give to everyone else.</p>
+        <p class="letter-sign">Always cheering for you,<br><span>Aru <span class="signature-heart">♥</span></span></p>
+        <div class="letter-stamp">MADE<br>WITH LOVE</div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="memories">
+      <div class="section-heading"><span class="section-index">02 / OUR LITTLE WORLD</span><span class="tiny-star">✳</span></div>
+      <div class="section-title-row">
+        <h2>Little moments,<br><em>big feelings.</em></h2>
+        <p class="section-intro">A place for the moments that deserve to stay a little longer.</p>
+      </div>
+
+      <div class="memory-grid">
+        <article class="memory-card memory-large" data-slot="0" data-memory="Replace this caption with the memory you never want to forget.">
+          <div class="memory-frame">
+            <button type="button" class="memory-open" aria-label="Open memory 01 or add photo">
+              <div class="photo-placeholder photo-one">
+                <span class="placeholder-icon">＋</span>
+                <span>Add your photo</span>
+                <small>OUR FAVOURITE MOMENT</small>
+              </div>
+              <img class="memory-img" alt="Our favourite moment" hidden>
+            </button>
+            <button type="button" class="photo-change-btn" data-upload-slot="0" aria-label="Select photo 1 from files">Select photo</button>
+            <input type="file" class="photo-file-input" data-file-slot="0" accept="image/*" hidden>
+          </div>
+          <div class="memory-caption"><span>01</span><span>One for the memory books</span><span>↗</span></div>
+        </article>
+
+        <article class="memory-card memory-offset" data-slot="1" data-memory="The kind of moment that makes you smile even when you think about it later.">
+          <div class="memory-frame">
+            <button type="button" class="memory-open" aria-label="Open memory 02 or add photo">
+              <div class="photo-placeholder photo-two">
+                <span class="placeholder-icon">＋</span>
+                <span>Add your photo</span>
+                <small>THAT LITTLE SMILE</small>
+              </div>
+              <img class="memory-img" alt="That little smile" hidden>
+            </button>
+            <button type="button" class="photo-change-btn" data-upload-slot="1" aria-label="Select photo 2 from files">Select photo</button>
+            <input type="file" class="photo-file-input" data-file-slot="1" accept="image/*" hidden>
+          </div>
+          <div class="memory-caption"><span>02</span><span>Your smile, always</span><span>↗</span></div>
+        </article>
+
+        <article class="memory-card" data-slot="2" data-memory="A tiny snapshot of a day that became something special.">
+          <div class="memory-frame">
+            <button type="button" class="memory-open" aria-label="Open memory 03 or add photo">
+              <div class="photo-placeholder photo-three">
+                <span class="placeholder-icon">＋</span>
+                <span>Add your photo</span>
+                <small>JUST US</small>
+              </div>
+              <img class="memory-img" alt="Just us being us" hidden>
+            </button>
+            <button type="button" class="photo-change-btn" data-upload-slot="2" aria-label="Select photo 3 from files">Select photo</button>
+            <input type="file" class="photo-file-input" data-file-slot="2" accept="image/*" hidden>
+          </div>
+          <div class="memory-caption"><span>03</span><span>Just us being us</span><span>↗</span></div>
+        </article>
+      </div>
+
+      <div class="media-toolbar">
+        <button type="button" class="outline-button" id="batch-photo-btn">Select multiple photos from files <span>＋</span></button>
+        <input type="file" id="batch-photo-input" accept="image/*" multiple hidden>
+        <button type="button" class="outline-button" id="clear-media-btn" hidden>Reset saved photos &amp; audio</button>
+      </div>
+      <p class="helper-text">Tap any placeholder, use "Select photo", or drop image files onto a frame to pick photos directly from your device. Your selections stay saved in this browser.</p>
+    </section>
+
+    <section class="section reveal" id="reasons">
+      <div class="section-heading"><span class="section-index">03 / A SMALL REMINDER</span><span class="tiny-star">✳</span></div>
+      <div class="reasons-panel">
+        <span class="big-quote">“</span>
+        <p class="micro-label">IN CASE YOU EVER FORGET</p>
+        <h2>One of a million<br><em>reasons I adore you.</em></h2>
+        <div class="reason-display" id="reason-display">The way you make an ordinary moment feel like my favourite part of the day.</div>
+        <button class="outline-button" id="reason-button">Another reason <span>♡</span></button>
+        <div class="reason-count"><span id="reason-number">01</span> / <span id="reason-total">10</span></div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="open-when">
+      <div class="section-heading"><span class="section-index">04 / OPEN WHEN...</span><span class="tiny-star">✳</span></div>
+      <div class="section-title-row"><h2>Little notes for<br><em>every version of you.</em></h2><p class="section-intro">Pick a letter. It's waiting for you.</p></div>
+      <div class="letter-grid">
+        <button class="note-card" data-note="sad"><span class="note-icon">☾</span><span class="note-title">You're feeling low</span><span class="note-subtitle">A soft reminder</span><span class="note-arrow">↗</span></button>
+        <button class="note-card" data-note="miss"><span class="note-icon">♡</span><span class="note-title">You miss me</span><span class="note-subtitle">Imagine a big hug</span><span class="note-arrow">↗</span></button>
+        <button class="note-card" data-note="angry"><span class="note-icon">☁</span><span class="note-title">You're annoyed at me</span><span class="note-subtitle">Okay, hear me out</span><span class="note-arrow">↗</span></button>
+        <button class="note-card" data-note="sleep"><span class="note-icon">✦</span><span class="note-title">You can't sleep</span><span class="note-subtitle">A little midnight calm</span><span class="note-arrow">↗</span></button>
+        <button class="note-card" data-note="doubt"><span class="note-icon">✿</span><span class="note-title">You doubt yourself</span><span class="note-subtitle">Look at you, shining</span><span class="note-arrow">↗</span></button>
+        <button class="note-card" data-note="love"><span class="note-icon">♥</span><span class="note-title">You need a reminder</span><span class="note-subtitle">Why you're my person</span><span class="note-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section reveal" id="quiz">
+      <div class="section-heading"><span class="section-index">05 / A TINY CHALLENGE</span><span class="tiny-star">✳</span></div>
+      <div class="quiz-card">
+        <div class="quiz-top"><span class="micro-label">RIDDHU × ARU</span><span id="quiz-progress">QUESTION 01 / 04</span></div>
+        <h2>How well do you know<br><em>our little world?</em></h2>
+        <p class="quiz-instruction">A tiny quiz — add your own inside jokes and memories in the JavaScript to make it truly yours.</p>
+        <div id="quiz-area">
+          <p class="quiz-question" id="quiz-question">What is the best part of my day?</p>
+          <div class="quiz-options" id="quiz-options"></div>
+          <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+          <button class="primary-button quiz-next" id="quiz-next" hidden>Next question <span>→</span></button>
+        </div>
+        <div id="quiz-result" hidden><div class="result-heart">♥</div><h3>Look at us, cutie.</h3><p id="quiz-result-text">No score could measure how much you mean to me.</p><button class="outline-button" id="quiz-restart">Play again ↻</button></div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="gifts">
+      <div class="section-heading"><span class="section-index">06 / A FEW LITTLE SURPRISES</span><span class="tiny-star">✳</span></div>
+      <div class="section-title-row"><h2>Pick a gift,<br><em>any gift.</em></h2><p class="section-intro">No wrapping paper needed. Just tap one.</p></div>
+      <div class="gift-grid">
+        <button class="gift-card" data-gift="date"><span class="gift-number">GIFT 01</span><span class="gift-emoji">🎟️</span><span class="gift-name">A date, on me</span><span class="gift-open">UNWRAP ↗</span></button>
+        <button class="gift-card" data-gift="playlist"><span class="gift-number">GIFT 02</span><span class="gift-emoji">🎧</span><span class="gift-name">Our soundtrack</span><span class="gift-open">UNWRAP ↗</span></button>
+        <button class="gift-card" data-gift="promise"><span class="gift-number">GIFT 03</span><span class="gift-emoji">🎁</span><span class="gift-name">A little promise</span><span class="gift-open">UNWRAP ↗</span></button>
+      </div>
+    </section>
+
+    <section class="section reveal" id="cake-section">
+      <div class="section-heading"><span class="section-index">07 / MAKE A WISH</span><span class="tiny-star">✳</span></div>
+      <div class="cake-panel">
+        <p class="micro-label">A CAKE JUST FOR YOU</p>
+        <h2>Make a wish,<br><em>birthday girl.</em></h2>
+        <div class="cake-scene">
+          <div class="cake-glow"></div>
+          <div class="candles">
+            <button class="candle lit" aria-label="Blow out candle 1"><span class="flame"></span></button>
+            <button class="candle lit" aria-label="Blow out candle 2"><span class="flame"></span></button>
+            <button class="candle lit" aria-label="Blow out candle 3"><span class="flame"></span></button>
+          </div>
+          <div class="cake-top"></div><div class="cake-body"><div class="icing-drip"></div><div class="cake-decoration">♥　✦　♥</div></div><div class="cake-plate"></div>
+        </div>
+        <p class="cake-hint" id="cake-hint">Tap each candle to blow it out and make your wish.</p>
+        <button class="outline-button" id="relight" hidden>Light them again ✨</button>
+      </div>
+    </section>
+
+    <section class="section reveal" id="universe">
+      <div class="section-heading"><span class="section-index">08 / SOMEWHERE IN THE STARS</span><span class="tiny-star">✳</span></div>
+      <div class="universe-panel">
+        <div class="starfield" id="starfield" aria-hidden="true"></div>
+        <div class="universe-content"><p class="micro-label">IN AN UNIVERSE OF POSSIBILITIES</p><h2>I'd still hope<br><em>to find you.</em></h2><p>Somewhere between a million stars and a thousand timelines, this is the little corner of the universe that belongs to us.</p><div class="countdown-wrap"><span class="micro-label">UNTIL YOUR NEXT BIRTHDAY</span><div id="countdown" class="countdown"><div><strong>--</strong><span>DAYS</span></div><div><strong>--</strong><span>HOURS</span></div><div><strong>--</strong><span>MINS</span></div><div><strong>--</strong><span>SECS</span></div></div><label class="date-label" for="birthday-date">Set your birthday date <input id="birthday-date" type="date"></label><p class="tiny-note">The countdown uses your device's local time.</p></div><button class="wish-button" id="wish-button">Send a wish into the stars ✦</button><p class="wish-response" id="wish-response" aria-live="polite"></p></div>
+      </div>
+    </section>
+
+    <section class="section final-section reveal" id="finale">
+      <div class="final-sparkle">✦</div><p class="micro-label">ONE LAST THING, RIDDHU</p>
+      <h2>You're my favourite<br><em>plot twist.</em></h2>
+      <p class="final-copy">Thank you for being exactly who you are. I hope this year is gentle with your heart, kind to your dreams, and full of moments that remind you how loved you are.</p>
+      <button class="primary-button" id="final-reveal">Open your last surprise <span>♡</span></button>
+      <div class="final-message" id="final-message" hidden><span class="final-heart">♥</span><p>Happy Birthday, Riddhu.</p><p class="final-big">If I had to choose again,<br>I'd choose you. Every time.</p><p class="final-sign">With all my love, always — Aru</p><div class="confetti-word">♡　✦　♡</div></div>
+      <footer>MADE WITH TOO MUCH LOVE <span>♥</span> BY ARU · FOR RIDDHU</footer>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-box">
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+      <span class="modal-sparkle">✦</span>
+      <p class="micro-label" id="modal-kicker">A LITTLE SURPRISE</p>
+      <h2 id="modal-title">For you, Riddhu</h2>
+      <img class="modal-photo" id="modal-photo" alt="" hidden>
+      <div class="modal-copy" id="modal-copy"></div>
+      <div class="modal-actions" id="modal-actions" hidden></div>
+      <button class="outline-button" data-close-modal>Keep this close ♡</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
